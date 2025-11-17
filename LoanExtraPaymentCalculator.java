@@ -1,5 +1,5 @@
-import java.util.Scanner;
 import java.text.DecimalFormat;
+import java.util.Scanner;
 
 public class LoanExtraPaymentCalculator {
 
